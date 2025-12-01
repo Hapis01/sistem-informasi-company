@@ -555,8 +555,8 @@ Project ini dilisensikan di bawah **MIT License** - lihat file [LICENSE](LICENSE
 **Hafiz Batubara**
 
 - Email: [hapisbatubara@gmail.com](mailto:hapisbatubara@gmail.com)
-- GitHub: [@hafizbtbr](https://github.com/hafizbtbr)
-- Website: [hafizbtbr.com](https://hafizbtbr.com)
+- GitHub: [@Hapis01](https://github.com/Hapis01)
+- Website: [hafizbatubara.my.id](https://hafizbatubara.my.id)
 
 ## ❓ FAQ
 
