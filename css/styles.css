@@ -1,0 +1,91 @@
+/* Custom styles for Istana Maimun landing */
+body {
+  background: #f8f9fa;
+}
+.hero-caption {
+  background: rgba(0, 0, 0, 0.35);
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+}
+.hero-caption h1 {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.gallery-card img {
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.35s ease, filter 0.35s ease;
+}
+.gallery-card:hover img {
+  transform: scale(1.03);
+  filter: brightness(0.95);
+}
+.carousel .carousel-item img {
+  height: 520px;
+  object-fit: cover;
+}
+/* Hero carousel enhancements */
+.hero-img {
+  filter: brightness(55%) contrast(105%);
+}
+.hero-layer {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-title {
+  color: #fff;
+  font-size: clamp(2.2rem, 6vw, 3.8rem);
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  transform: translateY(18px);
+}
+.hero-title.text-enter {
+  animation: heroFade 1.2s ease forwards;
+}
+@keyframes heroFade {
+  0% {
+    opacity: 0;
+    transform: translateY(18px) scale(0.96);
+  }
+  55% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+@media (max-width: 768px) {
+  .carousel .carousel-item img {
+    height: 300px;
+  }
+}
+
+/* subtle fade in animation for sections */
+.fade-in {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeInUp 0.8s forwards;
+}
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* pricing cards */
+.pricing-card {
+  border: 1px solid #e9ecef;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.pricing-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08) !important;
+}
